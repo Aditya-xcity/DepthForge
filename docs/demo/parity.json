@@ -1,0 +1,614 @@
+[
+ {
+  "sample": "rural-living-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 25082,
+  "mesh_faces": 47934,
+  "points": 25152,
+  "extents": [
+   2.2555,
+   1.5597,
+   1.3047
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 99918,
+  "mesh_faces": 194206,
+  "points": 100608,
+  "extents": [
+   1.7113,
+   1.1853,
+   1.3195
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 44379,
+  "mesh_faces": 84986,
+  "points": 44800,
+  "extents": [
+   2.9615,
+   2.053,
+   1.3173
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 25152,
+  "mesh_faces": 49660,
+  "points": 25152,
+  "extents": [
+   2.2555,
+   1.5597,
+   1.3047
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 25152,
+  "mesh_faces": 49660,
+  "points": 25152,
+  "extents": [
+   3.2266,
+   2.167,
+   0.3477
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 100606,
+  "mesh_faces": 199913,
+  "points": 100608,
+  "extents": [
+   2.4519,
+   1.6423,
+   0.3564
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 44784,
+  "mesh_faces": 88555,
+  "points": 44800,
+  "extents": [
+   4.2336,
+   2.8259,
+   0.3574
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 25152,
+  "mesh_faces": 49660,
+  "points": 25152,
+  "extents": [
+   3.2266,
+   2.167,
+   0.3477
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 25152,
+  "mesh_faces": 49660,
+  "points": 25152,
+  "extents": [
+   2.7975,
+   1.8788,
+   0.3014
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 100606,
+  "mesh_faces": 199913,
+  "points": 100608,
+  "extents": [
+   2.1259,
+   1.4239,
+   0.309
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 44784,
+  "mesh_faces": 88555,
+  "points": 44800,
+  "extents": [
+   3.6706,
+   2.4501,
+   0.3099
+  ]
+ },
+ {
+  "sample": "rural-living-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 25152,
+  "mesh_faces": 49660,
+  "points": 25152,
+  "extents": [
+   2.7975,
+   1.8788,
+   0.3014
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 24025,
+  "mesh_faces": 44393,
+  "points": 24576,
+  "extents": [
+   1.8957,
+   1.2851,
+   1.2431
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 96172,
+  "mesh_faces": 181938,
+  "points": 98304,
+  "extents": [
+   1.4311,
+   0.9681,
+   1.2454
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 42268,
+  "mesh_faces": 78172,
+  "points": 43776,
+  "extents": [
+   2.4789,
+   1.6767,
+   1.2459
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 24576,
+  "mesh_faces": 48514,
+  "points": 24576,
+  "extents": [
+   1.8957,
+   1.2851,
+   1.2431
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 23571,
+  "mesh_faces": 42330,
+  "points": 24576,
+  "extents": [
+   8.1549,
+   5.876,
+   6.5546
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 93541,
+  "mesh_faces": 170756,
+  "points": 98304,
+  "extents": [
+   6.1853,
+   4.4242,
+   6.5703
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 40245,
+  "mesh_faces": 70836,
+  "points": 43776,
+  "extents": [
+   10.5814,
+   7.6471,
+   6.5899
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 24576,
+  "mesh_faces": 48514,
+  "points": 24576,
+  "extents": [
+   8.1549,
+   5.876,
+   6.625
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 23571,
+  "mesh_faces": 42330,
+  "points": 24576,
+  "extents": [
+   7.0704,
+   5.0945,
+   5.6829
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 93541,
+  "mesh_faces": 170756,
+  "points": 98304,
+  "extents": [
+   5.3627,
+   3.8358,
+   5.6965
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 40245,
+  "mesh_faces": 70836,
+  "points": 43776,
+  "extents": [
+   9.1742,
+   6.6301,
+   5.7135
+  ]
+ },
+ {
+  "sample": "study-room",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 24576,
+  "mesh_faces": 48514,
+  "points": 24576,
+  "extents": [
+   7.0704,
+   5.0945,
+   5.7439
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 27245,
+  "mesh_faces": 50000,
+  "points": 27648,
+  "extents": [
+   2.4057,
+   1.5333,
+   1.2383
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 107926,
+  "mesh_faces": 200823,
+  "points": 110592,
+  "extents": [
+   1.8444,
+   1.1553,
+   1.2266
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 47297,
+  "mesh_faces": 84072,
+  "points": 49152,
+  "extents": [
+   3.094,
+   1.9902,
+   1.2236
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "relative",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 27648,
+  "mesh_faces": 54626,
+  "points": 27648,
+  "extents": [
+   2.5064,
+   1.5333,
+   1.325
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 27135,
+  "mesh_faces": 50610,
+  "points": 27648,
+  "extents": [
+   17.1868,
+   10.5777,
+   12.9063
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 107020,
+  "mesh_faces": 200072,
+  "points": 110592,
+  "extents": [
+   13.0078,
+   8.0449,
+   12.9631
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 44574,
+  "mesh_faces": 77476,
+  "points": 49152,
+  "extents": [
+   22.1098,
+   13.7832,
+   12.7852
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": false,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 27648,
+  "mesh_faces": 54626,
+  "points": 27648,
+  "extents": [
+   17.1868,
+   10.6201,
+   12.9063
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": 0.08,
+  "grazing_deg": null,
+  "mesh_vertices": 27135,
+  "mesh_faces": 50610,
+  "points": 27648,
+  "extents": [
+   14.9011,
+   9.171,
+   11.1898
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 60.0,
+  "step": 2,
+  "max_rel_jump": 0.04,
+  "grazing_deg": null,
+  "mesh_vertices": 107020,
+  "mesh_faces": 200072,
+  "points": 110592,
+  "extents": [
+   11.2779,
+   6.975,
+   11.2391
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 90.0,
+  "step": 3,
+  "max_rel_jump": 0.08,
+  "grazing_deg": 80.0,
+  "mesh_vertices": 44574,
+  "mesh_faces": 77476,
+  "points": 49152,
+  "extents": [
+   19.1694,
+   11.9502,
+   11.0849
+  ]
+ },
+ {
+  "sample": "tree-lined-street",
+  "model": "metric",
+  "calibrated": true,
+  "fov": 75.0,
+  "step": 4,
+  "max_rel_jump": null,
+  "grazing_deg": null,
+  "mesh_vertices": 27648,
+  "mesh_faces": 54626,
+  "points": 27648,
+  "extents": [
+   14.9011,
+   9.2077,
+   11.1898
+  ]
+ }
+]
