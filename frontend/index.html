@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>DepthForge: single-image 3D reconstruction</title>
+    <meta name="description" content="Turn one photograph into an interactive 3D point cloud or mesh with pretrained monocular depth estimation. Open-source research project with verified, honestly scoped results." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DepthForge: single-image 3D reconstruction" />
+    <meta property="og:description" content="Interactive demo: real precomputed depth maps, 3D geometry rebuilt live in your browser." />
+    <meta property="og:image" content="https://aditya-xcity.github.io/DepthForge/social-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Apply the saved appearance before first paint (avoids a light/dark flash).
+      try {
+        var s = JSON.parse(localStorage.getItem("depthforge.settings.v1") || "{}");
+        var dark = s.appearance === "dark" || ((!s.appearance || s.appearance === "system") && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>DepthForge needs JavaScript and WebGL to show the interactive 3D demo.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
