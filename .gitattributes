@@ -1,0 +1,14 @@
+# Normalise line endings so builds are reproducible on every OS.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary assets: never touch.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.npz binary
+*.ply binary
+*.glb binary
+*.ico binary

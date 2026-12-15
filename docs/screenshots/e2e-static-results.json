@@ -1,0 +1,225 @@
+{
+  "base": "http://127.0.0.1:4173/DepthForge/",
+  "results": [
+    {
+      "name": "landing renders live 3D hero from precomputed data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "landing page title and meta description",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "landing theme switch -> dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "route is hash based and under the subpath",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/DepthForge/#/app"
+    },
+    {
+      "name": "custom upload disabled in static demo (no fake inference)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sample reconstructs to points",
+      "ok": true,
+      "detail": "{\"kind\":\"points\",\"vertices\":43776,\"drawCalls\":1,\"geometries\":2,\"textures\":0,\"pixelRatio\":1,\"prScale\":1}"
+    },
+    {
+      "name": "labelled as precomputed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calibration applied (indoor + metric)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "depth map preview present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sidebar appearance toggle reaches dark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mesh renders from genuine rebuilt geometry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FOV changes estimated size",
+      "ok": true,
+      "detail": "7.18 × 5.10 × 5.74 m -> 8.88 × 6.30 × 5.74 m"
+    },
+    {
+      "name": "discontinuity threshold changes mesh",
+      "ok": true,
+      "detail": "96,960 v · 182,525 f -> 98,269 v · 194,379 f"
+    },
+    {
+      "name": "calibration toggle changes metric extents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview quality switching works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GLB export disabled in static demo (needs local app)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PLY mesh download is valid",
+      "ok": true,
+      "detail": "4.00 MB"
+    },
+    {
+      "name": "PLY point-cloud download is valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fullscreen enters",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "outdoor: calibration disabled + warning shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "TS geometry parity vs Python engine (36 cases)",
+      "ok": true,
+      "detail": "36/36 identical counts; worst count diff 0.000%, worst extent diff 0.012%"
+    },
+    {
+      "name": "research shows verified figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research separates depth accuracy from reconstruction accuracy",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings: dark appearance applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings persist across refresh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser refresh keeps the hash route",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reset preferences restores defaults",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "library lists saved reconstructions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reopening a saved project rebuilds it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "library delete works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard Tab reaches sidebar navigation and toolbar",
+      "ok": true,
+      "detail": "A,nav-app,nav-library,nav-gallery,nav-research,nav-settings,BUTTON,theme-cycle,toggle-sidebar,project-name,import-menu,toggle-previews"
+    },
+    {
+      "name": "all requests stay under the project subpath",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no localhost:8000 / FastAPI /api requests",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no failed (4xx/5xx) responses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no model downloads or external hosts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors (desktop)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile landing: no horizontal overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile workspace: no horizontal overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors (mobile)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tablet: no horizontal overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1366x768: smallest rendered text >= 12px",
+      "ok": true,
+      "detail": "12px"
+    },
+    {
+      "name": "WebGL unavailable: landing shows a graceful fallback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGL unavailable: workspace still shows stats and a fallback",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "WebGL unavailable: no uncaught errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

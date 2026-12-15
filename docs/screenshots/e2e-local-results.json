@@ -1,0 +1,148 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "renderer": "ANGLE (Intel, Intel(R) HD Graphics 520 (0x00001916) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "fps": 60.46633025924611,
+  "ttfgMs": 760,
+  "results": [
+    {
+      "name": "app loads; demo mode reported",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty state lists only public (CC0) samples",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uploads disabled in demo mode with explanation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research PLY opens without inference",
+      "ok": true,
+      "detail": "{\"kind\":\"points\",\"vertices\":63315,\"drawCalls\":1,\"geometries\":2,\"textures\":0,\"pixelRatio\":1,\"prScale\":1}"
+    },
+    {
+      "name": "sample → points in one click",
+      "ok": true,
+      "detail": "760 ms to geometry; {\"kind\":\"points\",\"vertices\":43776,\"drawCalls\":1,\"geometries\":2,\"textures\":0,\"pixelRatio\":1,\"prScale\":1}"
+    },
+    {
+      "name": "calibration applied for indoor+metric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bounding box reported in metres",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mesh renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FOV change reuses cached depth",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calibration toggle works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "outdoor: calibration disabled and warned (never silent)",
+      "ok": true,
+      "detail": "The metric model is trained for indoor scenes; outdoor distances are unreliable."
+    },
+    {
+      "name": "relative model reports arbitrary units; calibration disabled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export dl-mesh-ply",
+      "ok": true,
+      "detail": "3.83 MB"
+    },
+    {
+      "name": "export dl-points-glb",
+      "ok": true,
+      "detail": "1.57 MB"
+    },
+    {
+      "name": "export dl-mesh-glb",
+      "ok": true,
+      "detail": "3.74 MB"
+    },
+    {
+      "name": "export dl-points-ply",
+      "ok": true,
+      "detail": "1.47 MB"
+    },
+    {
+      "name": "PLY exported by the app re-imports into the viewer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "orbit interaction renders smoothly",
+      "ok": true,
+      "detail": "60.5 fps (rAF cadence)"
+    },
+    {
+      "name": "viewer idles (render on demand)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GPU geometries disposed on swap",
+      "ok": true,
+      "detail": "before 2, after 2"
+    },
+    {
+      "name": "previews can be hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "inspector can be hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fullscreen works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "dark appearance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "library page shows saved projects",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "settings page lists installed models",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "research page figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "calibration_factor": 0.86700934,
+ "samples": [
+  {
+   "id": "rural-living-room",
+   "title": "Living room (indoor)",
+   "scene_type": "indoor",
+   "image": "demo/rural-living-room/image.jpg",
+   "thumb": "demo/rural-living-room/thumb.jpg",
+   "attribution": {
+    "id": "rural-living-room",
+    "title": "Living room, rural house (Brazil)",
+    "scene_type": "indoor",
+    "file": "public/rural-living-room.jpg",
+    "commons_title": "File:Living room of a typical rural house in northeast Brazil.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+     5619,
+     3834
+    ],
+    "downloaded_bytes": 1234465
+   },
+   "models": {
+    "relative": {
+     "file": "demo/rural-living-room/depth_relative.png",
+     "vis": "demo/rural-living-room/depthvis_relative.jpg",
+     "min": 0.736328125,
+     "max": 3.45703125,
+     "width": 768,
+     "height": 524
+    },
+    "metric": {
+     "file": "demo/rural-living-room/depth_metric.png",
+     "vis": "demo/rural-living-room/depthvis_metric.jpg",
+     "min": 1.798828125,
+     "max": 2.189453125,
+     "width": 768,
+     "height": 524
+    }
+   }
+  },
+  {
+   "id": "study-room",
+   "title": "Study room (indoor)",
+   "scene_type": "indoor",
+   "image": "demo/study-room/image.jpg",
+   "thumb": "demo/study-room/thumb.jpg",
+   "attribution": {
+    "id": "study-room",
+    "title": "Study room, Abbotsford House",
+    "scene_type": "indoor",
+    "file": "public/study-room.jpg",
+    "commons_title": "File:Abbotsford House Study Room.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg",
+    "author": "Michael D Beckwith",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+     8687,
+     5791
+    ],
+    "downloaded_bytes": 908838
+   },
+   "models": {
+    "relative": {
+     "file": "demo/study-room/depth_relative.png",
+     "vis": "demo/study-room/depthvis_relative.jpg",
+     "min": 0.32763671875,
+     "max": 5.40234375,
+     "width": 768,
+     "height": 512
+    },
+    "metric": {
+     "file": "demo/study-room/depth_metric.png",
+     "vis": "demo/study-room/depthvis_metric.jpg",
+     "min": 2.552734375,
+     "max": 9.40625,
+     "width": 768,
+     "height": 512
+    }
+   }
+  },
+  {
+   "id": "tree-lined-street",
+   "title": "Tree-lined street (outdoor)",
+   "scene_type": "outdoor",
+   "image": "demo/tree-lined-street/image.jpg",
+   "thumb": "demo/tree-lined-street/thumb.jpg",
+   "attribution": {
+    "id": "tree-lined-street",
+    "title": "Tree-lined street (outdoor)",
+    "scene_type": "outdoor",
+    "file": "public/tree-lined-street.jpg",
+    "commons_title": "File:20250318 181205 street trees in Renhuagong 3rd Road.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20250318_181205_street_trees_in_Renhuagong_3rd_Road.jpg",
+    "author": "Saimmx",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+     4080,
+     3060
+    ],
+    "downloaded_bytes": 1023015
+   },
+   "models": {
+    "relative": {
+     "file": "demo/tree-lined-street/depth_relative.png",
+     "vis": "demo/tree-lined-street/depthvis_relative.jpg",
+     "min": -0.30615234375,
+     "max": 6.01171875,
+     "width": 768,
+     "height": 576
+    },
+    "metric": {
+     "file": "demo/tree-lined-street/depth_metric.png",
+     "vis": "demo/tree-lined-street/depthvis_metric.jpg",
+     "min": 3.482421875,
+     "max": 16.59375,
+     "width": 768,
+     "height": 576
+    }
+   }
+  }
+ ]
+}

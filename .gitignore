@@ -1,0 +1,150 @@
+# ───────── Python ─────────
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ───────── Virtual environments ─────────
+.venv/
+venv/
+env/
+ENV/
+
+# ───────── Node.js / frontend ─────────
+node_modules/
+.npm/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+*.tsbuildinfo
+coverage/
+# Intermediate static build; the published copy lives in docs/
+frontend/dist-pages/
+
+# ───────── Environment variables and secrets ─────────
+.env
+.env.*
+!.env.example
+!.env.template
+# Build-mode flag for the static demo (contains no secret)
+!.env.pages
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# ───────── Machine-learning weights and caches (downloaded at run time) ─────────
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.tflite
+checkpoints/
+weights/
+model_cache/
+.huggingface/
+
+# ───────── Jupyter ─────────
+.ipynb_checkpoints/
+# Original 171 MB Colab notebook with embedded outputs (kept locally)
+notebooks/original/
+
+# ───────── Private / unlicensed local assets (never publish) ─────────
+# Two early sample images of unknown provenance, files derived from them, and the Colab PDF that embeds them.
+samples/*.png
+samples/samples.local.json
+samples/precomputed/1246ffe1130439c3_*.npz
+samples/precomputed/49bdd77c83cd7a7e_*.npz
+outputs/
+notebooks/*Colab.pdf
+
+# ───────── Local runtime files ─────────
+/backend/uploads/
+/backend/cache/
+/backend/outputs/
+/backend/temp/
+/backend/logs/
+/uploads/
+/temp/
+/tmp/
+/logs/
+*.log
+*.pid
+
+# ───────── Local databases ─────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ───────── Browser testing artifacts ─────────
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# ───────── IDE and editor files ─────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+
+# ───────── Operating-system files ─────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ───────── Coding-assistant / tooling files ─────────
+.claude/
+CLAUDE.md
+.codex/
+AGENTS.md
+.cursor/
+.cursorrules
+AI_LOGS/
+.ai/
+.aider*
+.gemini/
+GEMINI.md
+
+# ───────── Temporary archives and backups ─────────
+*.bak
+*.tmp
+*.old
+*.zip
+*.7z
+*.rar
+
+# ───────── Keep: GitHub Pages deployment and demo assets ─────────
+!docs/
+!docs/index.html
+!docs/.nojekyll
+!docs/assets/
+!docs/assets/**
+!docs/demo/
+!docs/demo/**
+!docs/screenshots/
+!docs/screenshots/**
+!frontend/public/demo/
+!frontend/public/demo/**
+!samples/public/
+!samples/public/**

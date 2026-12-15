@@ -1,0 +1,24 @@
+﻿
+public/study-room.jpg: upload 253 ms, stored 1920x1280 (orig [1920, 1280])
+  metric   cold/first             wall   18550 ms | inference    3556 | recon    129 | cache=False | mesh 96,962v/182,540f | bbox 7.18x5.10x5.75 m
+  metric   same depth, FOV 60     wall     322 ms | inference       0 | recon    129 | cache=True | mesh 96,962v/182,540f | bbox 5.40x3.84x5.75 m
+  metric   same depth, stride 1   wall     411 ms | inference       0 | recon    252 | cache=True | mesh 390,363v/763,427f | bbox 7.18x5.18x5.94 m
+  relative cold/first             wall    4305 ms | inference    3280 | recon     72 | cache=False | mesh 97,529v/186,426f | bbox 1.90x1.29x1.25 arbitrary
+  relative same depth, FOV 60     wall     253 ms | inference       0 | recon     73 | cache=True | mesh 97,529v/186,426f | bbox 1.43x0.97x1.25 arbitrary
+  relative same depth, stride 1   wall     552 ms | inference       0 | recon    311 | cache=True | mesh 391,496v/766,810f | bbox 1.97x1.31x1.27 arbitrary
+  metric   max_side=1280 (new size)   inference 8357 ms
+  geometry fetch (50k budget): 251 ms, 1.58 MB
+  full-density mesh GLB export (stride 1): 2839 ms, 43.3 MB
+
+public/tree-lined-street.jpg: upload 62 ms, stored 1920x1440 (orig [1920, 1440])
+  metric   cold/first             wall    2765 ms | inference    2498 | recon     84 | cache=False | mesh 109,545v/212,769f | bbox 17.29x10.69x12.97 m
+  metric   same depth, FOV 60     wall     183 ms | inference       0 | recon     66 | cache=True | mesh 109,545v/212,769f | bbox 13.01x8.05x12.97 m
+  metric   same depth, stride 1   wall     833 ms | inference       0 | recon    550 | cache=True | mesh 440,080v/871,546f | bbox 17.31x10.70x13.11 m
+  relative cold/first             wall    9478 ms | inference    9018 | recon    159 | cache=False | mesh 109,822v/210,429f | bbox 2.46x1.54x1.26 arbitrary
+  relative same depth, FOV 60     wall     460 ms | inference       0 | recon    153 | cache=True | mesh 109,822v/210,429f | bbox 1.85x1.16x1.26 arbitrary
+  relative same depth, stride 1   wall    1032 ms | inference       0 | recon    608 | cache=True | mesh 440,345v/865,573f | bbox 2.64x1.54x1.33 arbitrary
+  metric   max_side=1280 (new size)   inference 5671 ms
+  geometry fetch (50k budget): 105 ms, 1.84 MB
+  full-density mesh GLB export (stride 1): 2203 ms, 48.9 MB
+
+[{"image": "public/study-room.jpg", "model": "metric", "case": "cold/first", "wall_ms": 18550.0921999992, "inference_ms": 3555.9, "reconstruction_ms": 128.6, "depth_cache_hit": false}]
