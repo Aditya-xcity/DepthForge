@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rural-living-room",
+    "title": "Living room, rural house (Brazil)",
+    "scene_type": "indoor",
+    "file": "public/rural-living-room.jpg",
+    "commons_title": "File:Living room of a typical rural house in northeast Brazil.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Living_room_of_a_typical_rural_house_in_northeast_Brazil.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+      5619,
+      3834
+    ],
+    "downloaded_bytes": 1234465
+  },
+  {
+    "id": "study-room",
+    "title": "Study room, Abbotsford House",
+    "scene_type": "indoor",
+    "file": "public/study-room.jpg",
+    "commons_title": "File:Abbotsford House Study Room.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Abbotsford_House_Study_Room.jpg",
+    "author": "Michael D Beckwith",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+      8687,
+      5791
+    ],
+    "downloaded_bytes": 908838
+  },
+  {
+    "id": "tree-lined-street",
+    "title": "Tree-lined street (outdoor)",
+    "scene_type": "outdoor",
+    "file": "public/tree-lined-street.jpg",
+    "commons_title": "File:20250318 181205 street trees in Renhuagong 3rd Road.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20250318_181205_street_trees_in_Renhuagong_3rd_Road.jpg",
+    "author": "Saimmx",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original_size": [
+      4080,
+      3060
+    ],
+    "downloaded_bytes": 1023015
+  }
+]

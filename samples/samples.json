@@ -1,0 +1,23 @@
+[
+  {
+    "id": "rural-living-room",
+    "title": "Living room (indoor)",
+    "file": "public/rural-living-room.jpg",
+    "scene_type": "indoor",
+    "public": true
+  },
+  {
+    "id": "study-room",
+    "title": "Study room (indoor)",
+    "file": "public/study-room.jpg",
+    "scene_type": "indoor",
+    "public": true
+  },
+  {
+    "id": "tree-lined-street",
+    "title": "Tree-lined street (outdoor)",
+    "file": "public/tree-lined-street.jpg",
+    "scene_type": "outdoor",
+    "public": true
+  }
+]
