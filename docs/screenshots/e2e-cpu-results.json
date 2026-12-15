@@ -1,0 +1,66 @@
+{
+  "base": "http://127.0.0.1:8001",
+  "uploadToRenderMs": 17422,
+  "results": [
+    {
+      "name": "CPU mode reported",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "upload enabled in CPU mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "invalid file type rejected with a clear message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uploaded photo reconstructs via REAL model inference (cold: includes model load)",
+      "ok": true,
+      "detail": "inference 3.15 s; upload to render 17.4 s"
+    },
+    {
+      "name": "source labelled as live inference on cpu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "viewer shows reconstructed points",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FOV change after real inference does not re-run the model",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "relative model: arbitrary units, calibration disabled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uploaded image saved to library (IndexedDB)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "saved upload reopens (re-uploaded + rebuilt)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "EXIF-rotated phone photo is shown upright (landscape)",
+      "ok": true,
+      "detail": "1024x683"
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
